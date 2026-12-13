@@ -2,8 +2,8 @@ import pickle
 import torch
 import pandas as pd
 
-from data import state_to_tensor
 from architecture import PacmanNetwork
+from pacmanagent import PacmanAgent
 
 
 class SubmissionWriter:
@@ -31,10 +31,10 @@ class SubmissionWriter:
         !!! Your predicted actions should follow the same order
         as the test set provided.
         """
+        agent = PacmanAgent(self.model)
         actions = []
         for state in self.test_set:
-            x = state_to_tensor(state).unsqueeze(0)
-            # Your code here
+            actions.append(agent.get_action(state))
         return actions
 
     def write_csv(self, actions, file_name="submission"):

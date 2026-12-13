@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Mac / Windows artifacts
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# IDEs & Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary & test outputs
+.pytest_cache/
+.ipynb_checkpoints/
+
+# QMNIST data downloaded by mnist.ipynb
+/data/
+/mnist.ipynb
